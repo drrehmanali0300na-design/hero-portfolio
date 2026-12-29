@@ -1,5 +1,7 @@
 # Abdul Rehman — Developer Portfolio
 
+
+**Live site:** https://hero-portfolio-fw3v.vercel.app
 A premium, fully responsive **Black + Electric Blue** personal portfolio for a
 Full-Stack Web Developer, built as a production **Next.js (App Router)** app with a
 **PostgreSQL** database (Drizzle ORM) behind the contact form — plus a complete,

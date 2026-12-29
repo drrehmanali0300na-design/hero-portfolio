@@ -3,7 +3,7 @@ import { PROJECTS } from "@/lib/profile";
 import Icon from "./Icons";
 
 /**
- * Featured projects — seven cards.
+ * Featured projects — ten cards.
  * Demo / GitHub URLs are editable placeholders (see src/lib/profile.ts):
  * they intentionally point to non-working placeholder destinations until
  * you replace them with your real links.
@@ -18,7 +18,7 @@ export default function Projects() {
             Work I&apos;m <span className="text-accent">Proud Of</span>
           </h2>
           <p className="section-text section-head-text">
-            A selection of seven projects spanning business sites, SaaS platforms,
+            A selection of ten projects spanning business sites, SaaS platforms,
             e-commerce, AI tooling and desktop applications.
           </p>
         </div>
