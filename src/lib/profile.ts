@@ -82,6 +82,16 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     id: "01",
+    name: "ShopHub — Multi-Vendor E-Commerce Marketplace",
+    description:
+      "A Daraz-style multi-vendor marketplace for the Pakistan market (PKR) — hero-first storefront with real product photos, flash sales with live countdown, and customer, seller, support and admin roles with server-side permissions.",
+    tech: ["Django", "DRF", "PostgreSQL", "Bootstrap 5"],
+    image: "/assets/images/projects/project-07-shophub.svg",
+    demo: "https://github.com/drrehmanali0300na-design/ShopHub",
+    repo: "https://github.com/drrehmanali0300na-design/ShopHub",
+  },
+  {
+    id: "02",
     name: "HAULNEX Dispatch",
     description:
       "A professional website for an American truck dispatching business — service pages, load information and a lead-generation flow built to earn trust and convert visitors into clients.",
@@ -91,7 +101,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
   },
   {
-    id: "02",
+    id: "03",
     name: "SearchGap SEO SaaS",
     description:
       "An SEO opportunity scanner and competitor content-gap analysis platform — it surfaces missing topics, tracks keyword movement and turns raw data into a prioritized content roadmap.",
@@ -101,7 +111,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
   },
   {
-    id: "03",
+    id: "04",
     name: "E-Commerce Fashion Store",
     description:
       "A premium fashion e-commerce website with lookbook-style product pages, cart UX and a clean checkout flow — architected for a future Shopify Storefront API integration.",
@@ -111,7 +121,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
   },
   {
-    id: "04",
+    id: "05",
     name: "AI Advisor Platform",
     description:
       "An intelligent AI-powered advisor website with conversational functionality — a Django backend serves the API and session logic behind a fast, responsive chat experience.",
@@ -121,7 +131,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/AI-Agent",
   },
   {
-    id: "05",
+    id: "06",
     name: "Pharmacy Management System",
     description:
       "A pharmacy management and point-of-sale system with inventory tracking, sales, prescriptions and management reporting — powered by Django and a PostgreSQL database.",
@@ -131,7 +141,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
   },
   {
-    id: "06",
+    id: "07",
     name: "Bank Management System",
     description:
       "A Bank Management System built to manage banking records and financial operations with a web-based interface.",
