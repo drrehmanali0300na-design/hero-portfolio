@@ -92,6 +92,36 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "02",
+    name: "SachCheck AI — AI Video Detector",
+    description:
+      "A free AI video detector built for Urdu/Hindi videos that spread on WhatsApp — it measures real signals in the browser and gives an evidence report with timestamps and a WhatsApp-proof confidence score, instead of just a percentage.",
+    tech: ["JavaScript", "Python", "Three.js"],
+    image: "/assets/images/projects/project-08-sachcheck.svg",
+    demo: "https://drrehmanali0300na-design.github.io/SachCheck-AI/",
+    repo: "https://github.com/drrehmanali0300na-design/SachCheck-AI",
+  },
+  {
+    id: "03",
+    name: "AUCTRA — 3D Online Auction Marketplace",
+    description:
+      "A premium 3D online auction marketplace with real-time bidding and buyer, seller and admin dashboards across 33 pages — Three.js visuals on the frontend with a Django backend handling auctions and bids.",
+    tech: ["HTML", "CSS", "JavaScript", "Three.js", "Django"],
+    image: "/assets/images/projects/project-09-auctra.svg",
+    demo: "https://github.com/drrehmanali0300na-design/AUCTRA",
+    repo: "https://github.com/drrehmanali0300na-design/AUCTRA",
+  },
+  {
+    id: "04",
+    name: "Bank Salary Management System",
+    description:
+      "A web-based salary management system for bank employees — admin dashboard with employee records, salary and bonus tracking, monthly payroll totals, reports, notifications and data export.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    image: "/assets/images/projects/project-06-bank-management.jpg",
+    demo: "https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System",
+    repo: "https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System",
+  },
+  {
+    id: "05",
     name: "HAULNEX Dispatch",
     description:
       "A professional website for an American truck dispatching business — service pages, load information and a lead-generation flow built to earn trust and convert visitors into clients.",
@@ -101,7 +131,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
   },
   {
-    id: "03",
+    id: "06",
     name: "SearchGap SEO SaaS",
     description:
       "An SEO opportunity scanner and competitor content-gap analysis platform — it surfaces missing topics, tracks keyword movement and turns raw data into a prioritized content roadmap.",
@@ -111,7 +141,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
   },
   {
-    id: "04",
+    id: "07",
     name: "E-Commerce Fashion Store",
     description:
       "A premium fashion e-commerce website with lookbook-style product pages, cart UX and a clean checkout flow — architected for a future Shopify Storefront API integration.",
@@ -121,7 +151,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
   },
   {
-    id: "05",
+    id: "08",
     name: "AI Advisor Platform",
     description:
       "An intelligent AI-powered advisor website with conversational functionality — a Django backend serves the API and session logic behind a fast, responsive chat experience.",
@@ -131,7 +161,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/AI-Agent",
   },
   {
-    id: "06",
+    id: "09",
     name: "Pharmacy Management System",
     description:
       "A pharmacy management and point-of-sale system with inventory tracking, sales, prescriptions and management reporting — powered by Django and a PostgreSQL database.",
@@ -141,7 +171,7 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
   },
   {
-    id: "07",
+    id: "10",
     name: "Bank Management System",
     description:
       "A Bank Management System built to manage banking records and financial operations with a web-based interface.",
