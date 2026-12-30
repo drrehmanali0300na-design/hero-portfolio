@@ -49,7 +49,7 @@ export default function Services() {
             rel="noopener noreferrer"
             className="btn-x btn-x-primary"
           >
-            <Icon name="fiverr" size={18} />
+            <Icon name="fiverr" size={18} className="fiverr-icon" />
             Hire Me on Fiverr
           </a>
         </div>

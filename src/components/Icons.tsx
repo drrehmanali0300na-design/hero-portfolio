@@ -60,18 +60,12 @@ const FILLED2: Partial<Record<IconName, ReactNode>> = {
 };
 
 FILLED2.fiverr = (
-  <text
-    x="12"
-    y="17.5"
-    textAnchor="middle"
-    fontSize="14"
-    fontWeight="800"
-    fontStyle="italic"
-    fontFamily="Arial, Helvetica, sans-serif"
-    fill="currentColor"
-  >
-    fi
-  </text>
+  <>
+    {/* Fiverr "fi" wordmark glyph, drawn to match the other brand icons */}
+    <path d="M8.8 21V11.2H6.2V8.4h2.6V6.2C8.8 3.9 10.3 2.4 12.7 2.4c.9 0 1.8.15 2 .25v2.7c-.25-.05-.65-.1-1.05-.1-1.05 0-1.65.6-1.65 1.85v1.3h2.85l-.42 2.8H12V21H8.8z" />
+    <path d="M15.9 8.4h2.9V21h-2.9V8.4z" />
+    <circle cx="17.35" cy="4.7" r="1.95" />
+  </>
 );
 
 const STROKED: Partial<Record<IconName, ReactNode>> = {

@@ -82,7 +82,7 @@ export default function Footer() {
                 className="social-btn"
                 title="Fiverr — Hire Me"
               >
-                <Icon name="fiverr" size={18} />
+                <Icon name="fiverr" size={18} className="fiverr-icon" />
               </a>
               <a href={PROFILE.mailto} aria-label="Email" className="social-btn">
                 <Icon name="mail" size={18} />
@@ -143,7 +143,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <Icon name="fiverr" size={15} />
+                <Icon name="fiverr" size={15} className="fiverr-icon" />
                 <a
                   href={PROFILE.fiverr}
                   target="_blank"

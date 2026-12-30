@@ -100,7 +100,7 @@ export default function Hero() {
                 className="social-btn"
                 title="Fiverr — Hire Me"
               >
-                <Icon name="fiverr" size={19} />
+                <Icon name="fiverr" size={19} className="fiverr-icon" />
               </a>
               <a
                 href={PROFILE.mailto}

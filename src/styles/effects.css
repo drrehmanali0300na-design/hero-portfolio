@@ -137,3 +137,13 @@
 @media(prefers-reduced-motion:reduce){
   .hero-typing-cursor{animation:none}
 }
+
+/* Fiverr icon: matches the other social icons, turns Fiverr green on hover */
+.fiverr-icon{transition:transform .3s ease,color .3s ease}
+.social-btn:hover .fiverr-icon,.contact-method:hover .fiverr-icon{color:#1dbf73;transform:scale(1.15) rotate(-4deg)}
+.btn-x:hover .fiverr-icon{transform:scale(1.15) rotate(-4deg)}
+.footer-links a:hover .fiverr-icon{color:#1dbf73}
+@media(prefers-reduced-motion:reduce){
+  .fiverr-icon{transition:none}
+  .social-btn:hover .fiverr-icon,.contact-method:hover .fiverr-icon,.btn-x:hover .fiverr-icon{transform:none}
+}

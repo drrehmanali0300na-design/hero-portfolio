@@ -141,7 +141,7 @@ export default function Contact() {
                   title="Hire me on Fiverr"
                 >
                   <span className="contact-method-icon">
-                    <Icon name="fiverr" size={19} />
+                    <Icon name="fiverr" size={19} className="fiverr-icon" />
                   </span>
                   <span>
                     <span className="contact-method-label">Hire me on Fiverr</span>
