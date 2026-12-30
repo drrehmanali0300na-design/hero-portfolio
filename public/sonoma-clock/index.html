@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonoma Clock</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; }
+  body {
+    overflow:hidden; color:#fff; background:#000;
+    font-family:-apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing:antialiased; user-select:none; -webkit-user-select:none;
+  }
+  body.idle { cursor:none; }
+  #bg {
+    position:fixed; inset:-4%;
+    background:linear-gradient(160deg,#1b2a6b 0%,#7b2d8b 35%,#e65c41 70%,#f7b733 100%);
+    animation:slowzoom 70s ease-in-out infinite alternate;
+    will-change:transform;
+  }
+  @keyframes slowzoom { from { transform:scale(1); } to { transform:scale(1.07); } }
+  #shade {
+    position:fixed; inset:0;
+    background:linear-gradient(rgba(0,0,0,.28), rgba(0,0,0,0) 38%, rgba(0,0,0,0) 62%, rgba(0,0,0,.42));
+  }
+  .wrap {
+    position:relative; height:100%; display:flex; flex-direction:column;
+    align-items:center; text-align:center; padding-top:6.5vh;
+    text-shadow:0 2px 28px rgba(0,0,0,.5);
+  }
+  #date { font-size:clamp(22px, 2.7vw, 38px); font-weight:600; letter-spacing:.01em; }
+  #time {
+    font-size:clamp(130px, 20.5vw, 330px); font-weight:800; line-height:1.02;
+    letter-spacing:-.03em; font-variant-numeric:tabular-nums; margin-top:.5vh;
+  }
+  #secs { font-size:.24em; font-weight:700; letter-spacing:0; opacity:.92; margin-left:.08em; }
+  #ampm { font-size:.17em; font-weight:700; letter-spacing:.06em; opacity:.92; margin-left:.18em; }
+  .user { margin-top:auto; padding-bottom:5.5vh; display:flex; flex-direction:column; align-items:center; gap:10px; }
+  .avatar {
+    width:74px; height:74px; border-radius:50%;
+    background:linear-gradient(145deg, rgba(255,255,255,.95), rgba(255,190,140,.95));
+    color:#7a3b12; display:flex; align-items:center; justify-content:center;
+    font-size:34px; font-weight:800; text-shadow:none;
+    box-shadow:0 6px 24px rgba(0,0,0,.35), inset 0 0 0 2px rgba(255,255,255,.65);
+  }
+  #name { font-size:clamp(19px, 2vw, 26px); font-weight:700; }
+  #greet { font-size:clamp(14px, 1.5vw, 19px); font-weight:500; opacity:.94; }
+  #hint {
+    position:fixed; left:50%; bottom:16px; transform:translateX(-50%);
+    background:rgba(0,0,0,.42); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.28); border-radius:999px;
+    padding:8px 18px; font-size:13px; font-weight:500; white-space:nowrap;
+    opacity:1; transition:opacity .6s ease; pointer-events:none;
+  }
+  body.idle #hint { opacity:0; }
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="shade"></div>
+<div class="wrap">
+  <div id="date"></div>
+  <div id="time"></div>
+  <div class="user">
+    <div class="avatar">A</div>
+    <div id="name"></div>
+    <div id="greet"></div>
+  </div>
+</div>
+<div id="hint">Fullscreen ke liye click karo &nbsp;·&nbsp; Esc = bahar &nbsp;·&nbsp; F = fullscreen &nbsp;·&nbsp; S = seconds &nbsp;·&nbsp; T = 12/24 ghante</div>
+<script>
+(function () {
+  var showSeconds = false, use24h = false;
+  try {
+    showSeconds = localStorage.getItem('sonoma-seconds') === '1';
+    use24h = localStorage.getItem('sonoma-24h') === '1';
+  } catch (e) {}
+  function save() {
+    try {
+      localStorage.setItem('sonoma-seconds', showSeconds ? '1' : '0');
+      localStorage.setItem('sonoma-24h', use24h ? '1' : '0');
+    } catch (e) {}
+  }
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function tick() {
+    var n = new Date();
+    document.getElementById('date').textContent =
+      n.toLocaleDateString('en-GB', { weekday: 'long' }) + ', ' +
+      n.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
+    var h = n.getHours(), ampm = '';
+    if (!use24h) { ampm = h >= 12 ? 'PM' : 'AM'; h = h % 12; if (h === 0) h = 12; }
+    var html = (use24h ? pad(h) : h) + ':' + pad(n.getMinutes());
+    if (showSeconds) html += '<span id="secs">' + pad(n.getSeconds()) + '</span>';
+    if (ampm) html += '<span id="ampm">' + ampm + '</span>';
+    document.getElementById('time').innerHTML = html;
+    var hr = n.getHours();
+    var g = hr < 5 ? 'Shab bakhair' : hr < 12 ? 'Subah bakhair' :
+            hr < 17 ? 'Dopahar bakhair' : hr < 21 ? 'Shaam bakhair' : 'Shab bakhair';
+    document.getElementById('greet').textContent = g + ', ';
+  }
+  tick();
+  setInterval(tick, 250);
+
+  // Screen ko sone se rokne ki koshish (jahan browser support kare)
+  var wakeLock = null;
+  function keepAwake() {
+    if (navigator.wakeLock && navigator.wakeLock.request) {
+      navigator.wakeLock.request('screen').then(function (w) { wakeLock = w; }).catch(function () {});
+    }
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') keepAwake();
+  });
+
+  function toggleFullscreen() {
+    if (document.fullscreenElement) { document.exitFullscreen(); }
+    else if (document.documentElement.requestFullscreen) {
+      document.documentElement.requestFullscreen().then(keepAwake).catch(function () {});
+    }
+  }
+  document.body.addEventListener('click', function () {
+    if (!document.fullscreenElement) toggleFullscreen();
+  });
+  document.body.addEventListener('dblclick', toggleFullscreen);
+  document.addEventListener('keydown', function (e) {
+    var k = (e.key || '').toLowerCase();
+    if (k === 'f') toggleFullscreen();
+    else if (k === 's') { showSeconds = !showSeconds; save(); tick(); }
+    else if (k === 't') { use24h = !use24h; save(); tick(); }
+  });
+
+  // Mouse na hile to cursor + hint chhup jaye (asli lock screen jaisa)
+  var idleTimer = null;
+  function wake() {
+    document.body.classList.remove('idle');
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(function () { document.body.classList.add('idle'); }, 3500);
+  }
+  document.addEventListener('mousemove', wake);
+  document.addEventListener('keydown', wake);
+  wake();
+})();
+</script>
+</body>
+</html>

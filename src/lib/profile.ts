@@ -2,8 +2,10 @@
  * Central profile configuration.
  * Edit every name, link, project and copy string from this single file.
  *
- * NOTE: All demo/repo URLs below are EDITABLE PLACEHOLDERS.
- * Replace them with your real project URLs — do not ship placeholder links.
+ * Every project has a Live View link (demo) and a GitHub link (repo).
+ * Static tools (QR Code Generator, Sonoma Clock) are served live from
+ * this site's public/ folder; projects without a hosted demo link
+ * their Live View to the GitHub repository.
  */
 
 export const PROFILE = {
@@ -73,9 +75,9 @@ export type Project = {
   description: string;
   tech: string[];
   image: string;
-  /** Placeholder link — replace with the real live URL. */
+  /** Live View link — hosted demo, or the GitHub repo when no demo is hosted. */
   demo: string;
-  /** Placeholder link — replace with the real repository URL. */
+  /** GitHub repository URL. */
   repo: string;
 };
 
@@ -112,6 +114,26 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "04",
+    name: "QR Code Generator — Full Design Editing",
+    description:
+      "A free QR code generator with 14 QR types (URL, WiFi, WhatsApp, vCard, payment and more), 12 style presets, colours, gradients, dot and corner styles, logo and frame editing, and PNG/JPG/SVG download — works offline, try the Live View.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    image: "/assets/images/projects/project-11-qr-generator.svg",
+    demo: "/qr-code-generator/index.html",
+    repo: "https://github.com/drrehmanali0300na-design/QR-Code-Generator",
+  },
+  {
+    id: "05",
+    name: "Sonoma Clock — Lock Screen Clock for Older Macs",
+    description:
+      "A Sonoma-style lock screen clock for older Macs running macOS Monterey — a big live time and date over a sunset background, no risky system patch needed. Open the Live View to see it running.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    image: "/assets/images/projects/project-12-sonoma-clock.svg",
+    demo: "/sonoma-clock/index.html",
+    repo: "https://github.com/drrehmanali0300na-design/Sonoma-Clock",
+  },
+  {
+    id: "06",
     name: "Bank Salary Management System",
     description:
       "A web-based salary management system for bank employees — admin dashboard with employee records, salary and bonus tracking, monthly payroll totals, reports, notifications and data export.",
@@ -121,63 +143,63 @@ export const PROJECTS: Project[] = [
     repo: "https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System",
   },
   {
-    id: "05",
+    id: "07",
     name: "HAULNEX Dispatch",
     description:
       "A professional website for an American truck dispatching business — service pages, load information and a lead-generation flow built to earn trust and convert visitors into clients.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/assets/images/projects/project-01-haulnex.jpg",
-    demo: "https://example.com/demo/haulnex-dispatch",
+    demo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
     repo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
   },
   {
-    id: "06",
+    id: "08",
     name: "SearchGap SEO SaaS",
     description:
       "An SEO opportunity scanner and competitor content-gap analysis platform — it surfaces missing topics, tracks keyword movement and turns raw data into a prioritized content roadmap.",
     tech: ["Next.js", "TypeScript", "PostgreSQL"],
     image: "/assets/images/projects/project-02-searchgap.jpg",
-    demo: "https://example.com/demo/searchgap-seo",
+    demo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
     repo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
   },
   {
-    id: "07",
+    id: "09",
     name: "E-Commerce Fashion Store",
     description:
       "A premium fashion e-commerce website with lookbook-style product pages, cart UX and a clean checkout flow — architected for a future Shopify Storefront API integration.",
     tech: ["HTML", "CSS", "JavaScript", "Shopify API"],
     image: "/assets/images/projects/project-03-fashion.jpg",
-    demo: "https://example.com/demo/fashion-store",
+    demo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
     repo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
   },
   {
-    id: "08",
+    id: "10",
     name: "AI Advisor Platform",
     description:
       "An intelligent AI-powered advisor website with conversational functionality — a Django backend serves the API and session logic behind a fast, responsive chat experience.",
     tech: ["HTML", "CSS", "JavaScript", "Python", "Django"],
     image: "/assets/images/projects/project-04-ai-advisor.jpg",
-    demo: "https://example.com/demo/ai-advisor",
+    demo: "https://github.com/drrehmanali0300na-design/AI-Agent",
     repo: "https://github.com/drrehmanali0300na-design/AI-Agent",
   },
   {
-    id: "09",
+    id: "11",
     name: "Pharmacy Management System",
     description:
       "A pharmacy management and point-of-sale system with inventory tracking, sales, prescriptions and management reporting — powered by Django and a PostgreSQL database.",
     tech: ["Python", "Django", "JavaScript", "PostgreSQL"],
     image: "/assets/images/projects/project-05-pharmacy.jpg",
-    demo: "https://example.com/demo/pharmacy-system",
+    demo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
     repo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
   },
   {
-    id: "10",
+    id: "12",
     name: "Bank Management System",
     description:
       "A Bank Management System built to manage banking records and financial operations with a web-based interface.",
     tech: ["HTML", "CSS", "JavaScript", "Python"],
-    image: "/assets/images/projects/project-06-voice-assistant.jpg",
-    demo: "https://example.com/demo/ai-voice-assistant",
+    image: "/assets/images/projects/project-06-bank-management.jpg",
+    demo: "https://github.com/drrehmanali0300na-design/BSMS",
     repo: "https://github.com/drrehmanali0300na-design/BSMS",
   },
 ];
@@ -243,7 +265,7 @@ export const PROCESS = [
 ] as const;
 
 export const STATS = [
-  { value: 10, suffix: "+", label: "Projects Completed" },
+  { value: 12, suffix: "+", label: "Projects Completed" },
   { value: 3, suffix: "+", label: "Years of Experience" },
   { value: 12, suffix: "", label: "Technologies & Tools" },
   { value: 100, suffix: "%", label: "Responsive Builds" },

@@ -31,11 +31,13 @@ ready-to-run **Python / Django** backend for the same contact endpoint under
 - **Technical Skills** — Frontend / Backend / Other groups with honest progress
   bars (HTML5, CSS3, Bootstrap 5, JavaScript, Python, Django, RWD, Git & GitHub,
   SEO, REST API basics).
-- **Featured Projects — exactly 6** (HAULNEX Dispatch, SearchGap SEO SaaS,
-  E-Commerce Fashion Store, AI Advisor Platform, Pharmacy Management System,
-  AI Voice Assistant) with thumbnails, descriptions, tech tags, **Live Demo** and
-  **GitHub** buttons. Demo/repo URLs are **editable placeholders** — replace them
-  in `src/lib/profile.ts` (never shipped as real working links).
+- **Featured Projects — 12** (ShopHub, SachCheck AI, AUCTRA, QR Code Generator,
+  Sonoma Clock, Bank Salary Management System, HAULNEX Dispatch, SearchGap SEO
+  SaaS, E-Commerce Fashion Store, AI Advisor Platform, Pharmacy Management
+  System, Bank Management System) with thumbnails, descriptions, tech tags,
+  **Live View** and **GitHub** buttons on every card. The QR Code Generator and
+  Sonoma Clock live demos are served from `public/` on this site; SachCheck AI
+  links its hosted site; other projects link Live View to their GitHub repo.
 - **Services** — 6 services (frontend, backend, responsive, business, e-commerce,
   maintenance).
 - **Development Process** — 4 steps: Planning → UI/UX Design → Development →
@@ -70,7 +72,7 @@ ready-to-run **Python / Django** backend for the same contact endpoint under
 ├── public/
 │   └── assets/
 │       ├── images/             # portrait.jpg, about.jpg
-│       ├── images/projects/    # 6 project thumbnails
+│       ├── images/projects/    # project thumbnails
 │       └── icons/              # standalone SVG icons (also used by Django template)
 ├── backend/                    # Django project (see below)
 ├── drizzle.config.json
@@ -131,7 +133,7 @@ To use PostgreSQL instead of SQLite, install `psycopg2-binary` and set the
 ## Customizing
 
 Edit **`src/lib/profile.ts`** to change the name, email, social links, hero copy,
-skills, all six projects (including replacing the placeholder Live Demo / GitHub
+skills, all twelve projects (including the Live View / GitHub
 URLs with your real ones), services, process steps and stats. All sections read
 from that single file.
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a6b"/><stop offset="0.55" stop-color="#7b3f7d"/><stop offset="1" stop-color="#e8873a"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="600" cy="560" r="120" fill="#ffd98a" opacity="0.95"/>
+<rect y="620" width="1200" height="180" fill="#141c3f"/>
+<text x="600" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#ffffff" opacity="0.92">Wednesday, December 30</text>
+<text x="600" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="190" font-weight="bold" fill="#ffffff">9:41</text>
+<text x="600" y="730" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#f6d365">Sonoma Clock for Older Macs</text>
+</svg>
