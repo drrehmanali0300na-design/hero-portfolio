@@ -132,11 +132,28 @@ export default function Contact() {
                   </span>
                 </a>
               </li>
+              <li>
+                <a
+                  href={PROFILE.fiverr}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-method"
+                  title="Hire me on Fiverr"
+                >
+                  <span className="contact-method-icon">
+                    <Icon name="fiverr" size={19} />
+                  </span>
+                  <span>
+                    <span className="contact-method-label">Hire me on Fiverr</span>
+                    <span className="contact-method-value">fiverr.com/drrehman683</span>
+                  </span>
+                </a>
+              </li>
             </ul>
 
             <p className="backend-note">
               <Icon name="checkCircle" size={16} />
-              Send a message and I will reply within 24 hours. You can also reach me on LinkedIn, Instagram and YouTube.
+              Send a message and I will reply within 24 hours. You can also hire me on Fiverr, or reach me on LinkedIn, Instagram and YouTube.
             </p>
           </div>
 

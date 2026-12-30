@@ -1,4 +1,4 @@
-import { SERVICES } from "@/lib/profile";
+import { PROFILE, SERVICES } from "@/lib/profile";
 import Icon from "./Icons";
 import type { ComponentProps } from "react";
 
@@ -36,6 +36,22 @@ export default function Services() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="text-center mt-5" data-reveal>
+          <p className="section-text mb-3">
+            Prefer to order through a marketplace? My gigs are live on Fiverr —
+            Django web apps, e-commerce stores and custom websites.
+          </p>
+          <a
+            href={PROFILE.fiverr}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-x btn-x-primary"
+          >
+            <Icon name="fiverr" size={18} />
+            Hire Me on Fiverr
+          </a>
         </div>
       </div>
     </section>

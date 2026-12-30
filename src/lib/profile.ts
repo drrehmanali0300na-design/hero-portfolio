@@ -25,6 +25,7 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/abdul-rehman-fullstack/",
   instagram: "https://www.instagram.com/kinzabashir009/",
   youtube: "https://www.youtube.com/@KahaniWalaOfficialChannel",
+  fiverr: "https://www.fiverr.com/drrehman683",
   resume: "/resume/index.html",
   mailto: "mailto:drrehmanali0300na@gmail.com",
   portrait: "/assets/images/about.png",

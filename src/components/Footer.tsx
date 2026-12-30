@@ -74,6 +74,16 @@ export default function Footer() {
               >
                 <Icon name="youtube" size={18} />
               </a>
+              <a
+                href={PROFILE.fiverr}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Fiverr profile — hire me on Fiverr"
+                className="social-btn"
+                title="Fiverr — Hire Me"
+              >
+                <Icon name="fiverr" size={18} />
+              </a>
               <a href={PROFILE.mailto} aria-label="Email" className="social-btn">
                 <Icon name="mail" size={18} />
               </a>
@@ -130,6 +140,16 @@ export default function Footer() {
                   rel="noopener noreferrer"
                 >
                   LinkedIn — Abdul Rehman
+                </a>
+              </li>
+              <li>
+                <Icon name="fiverr" size={15} />
+                <a
+                  href={PROFILE.fiverr}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Fiverr — drrehman683
                 </a>
               </li>
               <li>

@@ -93,6 +93,16 @@ export default function Hero() {
                 <Icon name="youtube" size={19} />
               </a>
               <a
+                href={PROFILE.fiverr}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Fiverr profile — hire me on Fiverr"
+                className="social-btn"
+                title="Fiverr — Hire Me"
+              >
+                <Icon name="fiverr" size={19} />
+              </a>
+              <a
                 href={PROFILE.mailto}
                 aria-label="Send an email"
                 className="social-btn"
