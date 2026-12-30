@@ -32,7 +32,26 @@ export default function RevealFX() {
       observer.observe(el);
     }
 
-    return () => observer.disconnect();
+    // 3D tilt on project cards (desktop pointers only, respects reduced motion).
+    const fine = window.matchMedia("(pointer: fine)").matches;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const cleanups: Array<() => void> = [];
+    if (fine && !reduced) {
+      document.querySelectorAll<HTMLElement>(".project-card").forEach((card) => {
+        const move = (e: MouseEvent) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(950px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) translateY(-8px)`;
+        };
+        const leave = () => { card.style.transform = ""; };
+        card.addEventListener("mousemove", move);
+        card.addEventListener("mouseleave", leave);
+        cleanups.push(() => { card.removeEventListener("mousemove", move); card.removeEventListener("mouseleave", leave); });
+      });
+    }
+
+    return () => { observer.disconnect(); cleanups.forEach((fn) => fn()); };
   }, []);
 
   return null;

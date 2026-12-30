@@ -104,7 +104,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-method"
-                  title="GitHub (replace with your profile URL)"
+                  title="GitHub"
                 >
                   <span className="contact-method-icon">
                     <Icon name="github" size={19} />
@@ -121,14 +121,14 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-method"
-                  title="LinkedIn (replace with your profile URL)"
+                  title="LinkedIn"
                 >
                   <span className="contact-method-icon">
                     <Icon name="linkedin" size={19} />
                   </span>
                   <span>
                     <span className="contact-method-label">LinkedIn</span>
-                    <span className="contact-method-value">linkedin.com/in/abdul-rehman-69ba98416</span>
+                    <span className="contact-method-value">linkedin.com/in/abdul-rehman-fullstack</span>
                   </span>
                 </a>
               </li>
@@ -136,10 +136,7 @@ export default function Contact() {
 
             <p className="backend-note">
               <Icon name="checkCircle" size={16} />
-              This form is connected to a live backend (PostgreSQL via the
-              <code> /api/contact </code> endpoint) — your message is really stored,
-              not faked. A Django version of the same endpoint ships in{" "}
-              <code>backend/</code>.
+              Send a message and I will reply within 24 hours. You can also reach me on LinkedIn, Instagram and YouTube.
             </p>
           </div>
 

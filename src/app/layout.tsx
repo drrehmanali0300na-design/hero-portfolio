@@ -8,6 +8,7 @@ import "./globals.css";
 import "../styles/style.css";
 import "../styles/animations.css";
 import "../styles/responsive.css";
+import "../styles/effects.css";
 
 export const metadata: Metadata = {
   title: "Abdul Rehman — Full-Stack Web Developer",

@@ -54,6 +54,26 @@ export default function Footer() {
               >
                 <Icon name="linkedin" size={18} />
               </a>
+              <a
+                href={PROFILE.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram profile"
+                className="social-btn"
+                title="Instagram"
+              >
+                <Icon name="instagram" size={18} />
+              </a>
+              <a
+                href={PROFILE.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube channel"
+                className="social-btn"
+                title="YouTube — Kahani Wala Official"
+              >
+                <Icon name="youtube" size={18} />
+              </a>
               <a href={PROFILE.mailto} aria-label="Email" className="social-btn">
                 <Icon name="mail" size={18} />
               </a>

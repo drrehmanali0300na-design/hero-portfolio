@@ -1,0 +1,108 @@
+/* ===== Liquid Glass Navbar + 4D Effects (Abdul Rehman Portfolio) ===== */
+
+/* --- Apple-style Liquid Glass floating navbar --- */
+.site-navbar{
+  top:14px;left:50%;right:auto;transform:translateX(-50%);
+  width:min(1180px,calc(100% - 28px));
+  padding:10px 22px;border-radius:28px;
+  background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04) 45%,rgba(246,211,101,.08));
+  -webkit-backdrop-filter:blur(22px) saturate(180%);
+  backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08);
+  transition:all .45s cubic-bezier(.22,1,.36,1);
+}
+.site-navbar::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.35),transparent 38%,transparent 62%,rgba(246,211,101,.18));
+  opacity:.55;
+}
+.site-navbar.scrolled{
+  top:10px;padding:7px 20px;border-radius:24px;
+  background:linear-gradient(135deg,rgba(10,25,55,.62),rgba(8,17,38,.5) 55%,rgba(201,150,46,.16));
+  -webkit-backdrop-filter:blur(26px) saturate(200%);
+  backdrop-filter:blur(26px) saturate(200%);
+  border-color:rgba(246,211,101,.4);
+  box-shadow:0 22px 60px rgba(0,0,0,.55),0 0 34px rgba(201,150,46,.22),inset 0 1px 0 rgba(255,255,255,.5);
+}
+.site-navbar nav{position:relative;z-index:1}
+.nav-linkx{border-radius:16px;padding:7px 13px;transition:all .3s}
+.nav-linkx:hover{background:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.nav-linkx.active{background:linear-gradient(135deg,rgba(246,211,101,.32),rgba(201,150,46,.18));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 18px rgba(201,150,46,.3)}
+@media(max-width:991px){
+  .nav-menu{
+    background:linear-gradient(160deg,rgba(13,30,66,.78),rgba(7,19,44,.72));
+    -webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);
+    border:1px solid rgba(255,255,255,.25);border-radius:24px;
+    box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.4);
+  }
+}
+
+/* --- Hero animated 3D background: particles + floating orbs --- */
+.hero{position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-40%;pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 28%,rgba(246,211,101,.20),transparent 34%),
+    radial-gradient(circle at 84% 18%,rgba(22,119,255,.24),transparent 38%),
+    radial-gradient(circle at 68% 86%,rgba(201,150,46,.16),transparent 36%);
+  animation:orbDrift 16s ease-in-out infinite alternate;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:radial-gradient(rgba(246,211,101,.75) 1.4px,transparent 1.5px),radial-gradient(rgba(255,255,255,.6) 1px,transparent 1.1px);
+  background-size:130px 130px,86px 86px;background-position:0 0,42px 58px;
+  animation:particleFloat 22s linear infinite;
+}
+@keyframes orbDrift{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.08)}}
+@keyframes particleFloat{from{background-position:0 0,42px 58px}to{background-position:130px -260px,-44px -114px}}
+.hero .container{position:relative;z-index:2}
+.hero-visual{perspective:1200px}
+.portrait-wrap{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.hero-visual:hover .portrait-wrap{transform:rotateY(-6deg) rotateX(3deg) translateZ(14px)}
+.code-card{transform:translateZ(46px);box-shadow:0 34px 70px rgba(0,0,0,.55),0 0 40px rgba(201,150,46,.18)}
+.float-chip{box-shadow:0 16px 36px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+
+/* --- 3D tilt project cards with glare + depth --- */
+.project-card{
+  transform-style:preserve-3d;will-change:transform;
+  transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .35s;
+  box-shadow:0 16px 44px rgba(0,0,0,.42);
+}
+.project-card:hover{
+  border-color:rgba(246,211,101,.65);
+  box-shadow:0 38px 84px rgba(0,0,0,.62),0 0 46px rgba(201,150,46,.28);
+}
+.project-media{overflow:hidden}
+.project-media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 62%);
+  transform:translateX(-120%);transition:transform .8s ease;
+}
+.project-card:hover .project-media::after{transform:translateX(120%)}
+.project-card:hover .project-img{transform:scale(1.08)}
+
+/* --- Glass depth for other cards --- */
+.service-card,.skill-card,.process-card,.contact-form,.about-card{
+  box-shadow:0 18px 48px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.09);
+  transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .3s;
+}
+.service-card:hover,.skill-card:hover,.process-card:hover{
+  transform:translateY(-8px) scale(1.015);
+  border-color:rgba(246,211,101,.55);
+  box-shadow:0 34px 74px rgba(0,0,0,.55),0 0 38px rgba(201,150,46,.22);
+}
+.social-btn{transition:all .3s}
+.social-btn:hover{transform:translateY(-4px) scale(1.1);box-shadow:0 14px 30px rgba(201,150,46,.4)}
+.btn-x{transition:all .3s}
+.btn-x:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(201,150,46,.4)}
+
+/* --- Scroll reveal: deeper 3D entrance --- */
+[data-reveal]{transform:translateY(44px) rotateX(7deg);transform-origin:50% 100%}
+[data-reveal].revealed{transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  .hero::before,.hero::after{animation:none}
+  [data-reveal]{transform:none}
+  .project-card,.service-card,.skill-card{transition:none}
+}

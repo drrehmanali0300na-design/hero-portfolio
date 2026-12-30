@@ -45,6 +45,9 @@ export default function Hero() {
               <a href="#contact" className="btn-x btn-x-outline">
                 Let&apos;s Talk
               </a>
+              <a href={PROFILE.resume} target="_blank" rel="noopener noreferrer" className="btn-x btn-x-outline">
+                Download CV
+              </a>
             </div>
 
             <div className="hero-socials">
@@ -55,7 +58,7 @@ export default function Hero() {
                 rel="noopener noreferrer"
                 aria-label="GitHub profile"
                 className="social-btn"
-                title="GitHub (replace with your profile URL)"
+                title="GitHub"
               >
                 <Icon name="github" size={19} />
               </a>
@@ -65,9 +68,29 @@ export default function Hero() {
                 rel="noopener noreferrer"
                 aria-label="LinkedIn profile"
                 className="social-btn"
-                title="LinkedIn (replace with your profile URL)"
+                title="LinkedIn"
               >
                 <Icon name="linkedin" size={19} />
+              </a>
+              <a
+                href={PROFILE.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram profile"
+                className="social-btn"
+                title="Instagram"
+              >
+                <Icon name="instagram" size={19} />
+              </a>
+              <a
+                href={PROFILE.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube channel"
+                className="social-btn"
+                title="YouTube — Kahani Wala Official"
+              >
+                <Icon name="youtube" size={19} />
               </a>
               <a
                 href={PROFILE.mailto}
