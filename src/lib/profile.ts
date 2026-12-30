@@ -92,7 +92,7 @@ export const PROJECTS: Project[] = [
     description:
       "A Daraz-style multi-vendor marketplace for the Pakistan market (PKR) — hero-first storefront with real product photos, flash sales with live countdown, and customer, seller, support and admin roles with server-side permissions.",
     tech: ["Django", "DRF", "PostgreSQL", "Bootstrap 5"],
-    image: "/assets/images/projects/project-07-shophub.svg",
+    image: "/assets/images/projects/project-07-shophub-v2.svg",
     demo: "/demos/shophub/index.html",
     repo: "https://github.com/drrehmanali0300na-design/ShopHub",
   },
@@ -112,7 +112,7 @@ export const PROJECTS: Project[] = [
     description:
       "A premium 3D online auction marketplace with real-time bidding and buyer, seller and admin dashboards across 33 pages — Three.js visuals on the frontend with a Django backend handling auctions and bids.",
     tech: ["HTML", "CSS", "JavaScript", "Three.js", "Django"],
-    image: "/assets/images/projects/project-09-auctra.svg",
+    image: "/assets/images/projects/project-09-auctra-v2.svg",
     demo: "/demos/auctra/index.html",
     repo: "https://github.com/drrehmanali0300na-design/AUCTRA",
   },
