@@ -4,8 +4,9 @@
  *
  * Every project has a Live View link (demo) and a GitHub link (repo).
  * Static tools (QR Code Generator, Sonoma Clock) are served live from
- * this site's public/ folder; projects without a hosted demo link
- * their Live View to the GitHub repository.
+ * this site's public/ folder; every other project has a live demo
+ * preview page hosted under public/demos/, so Live View always
+ * opens a website, never GitHub.
  */
 
 export const PROFILE = {
@@ -75,7 +76,7 @@ export type Project = {
   description: string;
   tech: string[];
   image: string;
-  /** Live View link — hosted demo, or the GitHub repo when no demo is hosted. */
+  /** Live View link — always a live website/demo page, never GitHub. */
   demo: string;
   /** GitHub repository URL. */
   repo: string;
@@ -89,7 +90,7 @@ export const PROJECTS: Project[] = [
       "A Daraz-style multi-vendor marketplace for the Pakistan market (PKR) — hero-first storefront with real product photos, flash sales with live countdown, and customer, seller, support and admin roles with server-side permissions.",
     tech: ["Django", "DRF", "PostgreSQL", "Bootstrap 5"],
     image: "/assets/images/projects/project-07-shophub.svg",
-    demo: "https://github.com/drrehmanali0300na-design/ShopHub",
+    demo: "/demos/shophub/index.html",
     repo: "https://github.com/drrehmanali0300na-design/ShopHub",
   },
   {
@@ -109,7 +110,7 @@ export const PROJECTS: Project[] = [
       "A premium 3D online auction marketplace with real-time bidding and buyer, seller and admin dashboards across 33 pages — Three.js visuals on the frontend with a Django backend handling auctions and bids.",
     tech: ["HTML", "CSS", "JavaScript", "Three.js", "Django"],
     image: "/assets/images/projects/project-09-auctra.svg",
-    demo: "https://github.com/drrehmanali0300na-design/AUCTRA",
+    demo: "/demos/auctra/index.html",
     repo: "https://github.com/drrehmanali0300na-design/AUCTRA",
   },
   {
@@ -139,7 +140,7 @@ export const PROJECTS: Project[] = [
       "A web-based salary management system for bank employees — admin dashboard with employee records, salary and bonus tracking, monthly payroll totals, reports, notifications and data export.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/assets/images/projects/project-06-bank-management.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System",
+    demo: "/demos/bank-salary/index.html",
     repo: "https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System",
   },
   {
@@ -149,7 +150,7 @@ export const PROJECTS: Project[] = [
       "A professional website for an American truck dispatching business — service pages, load information and a lead-generation flow built to earn trust and convert visitors into clients.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/assets/images/projects/project-01-haulnex.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
+    demo: "/demos/haulnex/index.html",
     repo: "https://github.com/drrehmanali0300na-design/Haulnex-Dispatching-Website-",
   },
   {
@@ -159,7 +160,7 @@ export const PROJECTS: Project[] = [
       "An SEO opportunity scanner and competitor content-gap analysis platform — it surfaces missing topics, tracks keyword movement and turns raw data into a prioritized content roadmap.",
     tech: ["Next.js", "TypeScript", "PostgreSQL"],
     image: "/assets/images/projects/project-02-searchgap.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
+    demo: "/demos/searchgap/index.html",
     repo: "https://github.com/drrehmanali0300na-design/searchgap-seo",
   },
   {
@@ -169,7 +170,7 @@ export const PROJECTS: Project[] = [
       "A premium fashion e-commerce website with lookbook-style product pages, cart UX and a clean checkout flow — architected for a future Shopify Storefront API integration.",
     tech: ["HTML", "CSS", "JavaScript", "Shopify API"],
     image: "/assets/images/projects/project-03-fashion.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
+    demo: "/demos/fashion-store/index.html",
     repo: "https://github.com/drrehmanali0300na-design/Voltizio-_Store",
   },
   {
@@ -179,7 +180,7 @@ export const PROJECTS: Project[] = [
       "An intelligent AI-powered advisor website with conversational functionality — a Django backend serves the API and session logic behind a fast, responsive chat experience.",
     tech: ["HTML", "CSS", "JavaScript", "Python", "Django"],
     image: "/assets/images/projects/project-04-ai-advisor.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/AI-Agent",
+    demo: "/demos/ai-advisor/index.html",
     repo: "https://github.com/drrehmanali0300na-design/AI-Agent",
   },
   {
@@ -189,7 +190,7 @@ export const PROJECTS: Project[] = [
       "A pharmacy management and point-of-sale system with inventory tracking, sales, prescriptions and management reporting — powered by Django and a PostgreSQL database.",
     tech: ["Python", "Django", "JavaScript", "PostgreSQL"],
     image: "/assets/images/projects/project-05-pharmacy.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
+    demo: "/demos/pharmacy/index.html",
     repo: "https://github.com/drrehmanali0300na-design/Tahir_Pharmacy",
   },
   {
@@ -199,7 +200,7 @@ export const PROJECTS: Project[] = [
       "A Bank Management System built to manage banking records and financial operations with a web-based interface.",
     tech: ["HTML", "CSS", "JavaScript", "Python"],
     image: "/assets/images/projects/project-06-bank-management.jpg",
-    demo: "https://github.com/drrehmanali0300na-design/BSMS",
+    demo: "/demos/bank-management/index.html",
     repo: "https://github.com/drrehmanali0300na-design/BSMS",
   },
 ];

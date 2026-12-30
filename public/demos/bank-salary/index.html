@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Salary System — Live Demo | Abdul Rehman</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:linear-gradient(135deg,#050f26,#0b2a5e 60%,#071633);color:#eef2ff;min-height:100vh}
+a{color:#f6d365}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:1px solid #c9962e44;position:sticky;top:0;background:#050f26ee;backdrop-filter:blur(8px);z-index:9}
+.logo{font-family:Georgia,serif;font-size:24px;color:#f6d365;font-weight:bold}
+.btn{background:linear-gradient(135deg,#f6d365,#c9962e);color:#071633!important;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:#f6d365!important;border:1px solid #c9962e}
+.hero{text-align:center;padding:56px 5vw 30px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(32px,5vw,56px);background:linear-gradient(90deg,#fff,#f6d365);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:760px;margin:16px auto;color:#c7d2f5;font-size:18px;line-height:1.6}
+.chips span{display:inline-block;border:1px solid #c9962e88;color:#f6d365;border-radius:20px;padding:5px 14px;margin:4px;font-size:14px}
+.screen{max-width:1050px;margin:30px auto;background:#0a1e42;border:1px solid #c9962e66;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px #000a,0 0 60px #c9962e33}
+.bar{display:flex;gap:8px;padding:12px 16px;background:#071633;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%}
+.url{flex:1;background:#12295c;border-radius:8px;padding:6px 14px;color:#9db4e8;font-size:14px;margin-left:10px}
+.inner{padding:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#12295c;border:1px solid #ffffff1c;border-radius:16px;padding:18px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#c9962e}
+.thumb{height:120px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:52px;margin-bottom:14px}
+.price{color:#f6d365;font-weight:800;font-size:20px}
+.mut{color:#9db4e8;font-size:14px;line-height:1.55}
+.feat{max-width:1050px;margin:10px auto 60px;padding:0 5vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.feat .card h3{color:#f6d365;margin-bottom:8px}
+table{width:100%;border-collapse:collapse}th,td{padding:11px 10px;text-align:left;border-bottom:1px solid #ffffff1a;font-size:15px}
+th{color:#f6d365}.pill{background:#c9962e33;color:#f6d365;border-radius:14px;padding:3px 11px;font-size:13px}
+.stat{font-size:34px;font-weight:800;color:#f6d365}
+.bars{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:16px}
+.bars i{flex:1;background:linear-gradient(#f6d365,#c9962e);border-radius:8px 8px 0 0}
+.chat{display:flex;flex-direction:column;gap:12px;max-height:340px;overflow:auto}
+.msg{max-width:75%;padding:12px 16px;border-radius:16px;line-height:1.5}
+.me{align-self:flex-end;background:linear-gradient(135deg,#f6d365,#c9962e);color:#071633}
+.bot{align-self:flex-start;background:#12295c}
+input{flex:1;padding:13px 16px;border-radius:30px;border:1px solid #c9962e66;background:#071633;color:#fff;font-size:16px}
+.row{display:flex;gap:12px;margin-top:16px}
+footer{text-align:center;padding:34px;color:#9db4e8;border-top:1px solid #c9962e33}
+.note{text-align:center;color:#9db4e8;margin:6px auto 0;max-width:760px;padding:0 5vw}
+</style></head><body>
+<div class="top"><div class="logo">Bank Salary System</div><div>
+<a class="btn ghost" href="/">← Portfolio</a> <a class="btn" href="https://github.com/drrehmanali0300na-design/Bank-Salary-Management-System" target="_blank">GitHub Code</a></div></div>
+<div class="hero"><h1>Payroll, Bonuses & Reports — Sorted</h1><p>A web-based salary management system for bank employees — employee records, salary and bonus tracking, monthly payroll totals, reports and data export.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span></div></div>
+<p class="note">▶ This is the live interactive preview of the project. The full application code is on GitHub.</p>
+<div class="screen"><div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="url">🔒 bank-salary.live-demo</span></div>
+<div class="inner"><div class="grid" style="margin-bottom:20px"><div class="card"><p class="mut">Total Employees</p><p class="stat">248</p></div><div class="card"><p class="mut">Monthly Payroll</p><p class="stat">Rs 18.4M</p></div><div class="card"><p class="mut">Bonuses Paid</p><p class="stat">Rs 2.1M</p></div></div><table><tr><th>Employee</th><th>Department</th><th>Salary</th><th>Status</th></tr><tr><td>Ahmed Raza</td><td>Operations</td><td>Rs 145,000</td><td><span class="pill">Paid</span></td></tr><tr><td>Fatima Noor</td><td>Loans</td><td>Rs 132,500</td><td><span class="pill">Paid</span></td></tr><tr><td>Usman Tariq</td><td>Cards</td><td>Rs 118,000</td><td><span class="pill">Pending</span></td></tr><tr><td>Ayesha Khan</td><td>HR</td><td>Rs 156,750</td><td><span class="pill">Paid</span></td></tr></table></div></div>
+<div class="feat"><div class="card"><h3>Employee Records</h3><p class="mut">Complete staff records with department and grade tracking.</p></div><div class="card"><h3>Payroll & Bonus</h3><p class="mut">Monthly salary runs, bonus calculation and totals at a glance.</p></div><div class="card"><h3>Reports & Export</h3><p class="mut">Notifications, reports and one-click data export.</p></div></div>
+<footer>Built by <b>Abdul Rehman</b> · Full-Stack Web Developer · <a href="/">Back to Portfolio</a></footer>
+<script></script></body></html>

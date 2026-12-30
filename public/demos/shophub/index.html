@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShopHub — Live Demo | Abdul Rehman</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:linear-gradient(135deg,#050f26,#0b2a5e 60%,#071633);color:#eef2ff;min-height:100vh}
+a{color:#f6d365}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:1px solid #c9962e44;position:sticky;top:0;background:#050f26ee;backdrop-filter:blur(8px);z-index:9}
+.logo{font-family:Georgia,serif;font-size:24px;color:#f6d365;font-weight:bold}
+.btn{background:linear-gradient(135deg,#f6d365,#c9962e);color:#071633!important;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:#f6d365!important;border:1px solid #c9962e}
+.hero{text-align:center;padding:56px 5vw 30px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(32px,5vw,56px);background:linear-gradient(90deg,#fff,#f6d365);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:760px;margin:16px auto;color:#c7d2f5;font-size:18px;line-height:1.6}
+.chips span{display:inline-block;border:1px solid #c9962e88;color:#f6d365;border-radius:20px;padding:5px 14px;margin:4px;font-size:14px}
+.screen{max-width:1050px;margin:30px auto;background:#0a1e42;border:1px solid #c9962e66;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px #000a,0 0 60px #c9962e33}
+.bar{display:flex;gap:8px;padding:12px 16px;background:#071633;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%}
+.url{flex:1;background:#12295c;border-radius:8px;padding:6px 14px;color:#9db4e8;font-size:14px;margin-left:10px}
+.inner{padding:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#12295c;border:1px solid #ffffff1c;border-radius:16px;padding:18px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#c9962e}
+.thumb{height:120px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:52px;margin-bottom:14px}
+.price{color:#f6d365;font-weight:800;font-size:20px}
+.mut{color:#9db4e8;font-size:14px;line-height:1.55}
+.feat{max-width:1050px;margin:10px auto 60px;padding:0 5vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.feat .card h3{color:#f6d365;margin-bottom:8px}
+table{width:100%;border-collapse:collapse}th,td{padding:11px 10px;text-align:left;border-bottom:1px solid #ffffff1a;font-size:15px}
+th{color:#f6d365}.pill{background:#c9962e33;color:#f6d365;border-radius:14px;padding:3px 11px;font-size:13px}
+.stat{font-size:34px;font-weight:800;color:#f6d365}
+.bars{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:16px}
+.bars i{flex:1;background:linear-gradient(#f6d365,#c9962e);border-radius:8px 8px 0 0}
+.chat{display:flex;flex-direction:column;gap:12px;max-height:340px;overflow:auto}
+.msg{max-width:75%;padding:12px 16px;border-radius:16px;line-height:1.5}
+.me{align-self:flex-end;background:linear-gradient(135deg,#f6d365,#c9962e);color:#071633}
+.bot{align-self:flex-start;background:#12295c}
+input{flex:1;padding:13px 16px;border-radius:30px;border:1px solid #c9962e66;background:#071633;color:#fff;font-size:16px}
+.row{display:flex;gap:12px;margin-top:16px}
+footer{text-align:center;padding:34px;color:#9db4e8;border-top:1px solid #c9962e33}
+.note{text-align:center;color:#9db4e8;margin:6px auto 0;max-width:760px;padding:0 5vw}
+</style></head><body>
+<div class="top"><div class="logo">ShopHub</div><div>
+<a class="btn ghost" href="/">← Portfolio</a> <a class="btn" href="https://github.com/drrehmanali0300na-design/ShopHub" target="_blank">GitHub Code</a></div></div>
+<div class="hero"><h1>Pakistan's Multi-Vendor Marketplace</h1><p>A Daraz-style multi-vendor e-commerce marketplace for Pakistan — flash sales, real product photos, COD, JazzCash & Easypaisa, and customer, seller, support and admin dashboards.</p><div class="chips"><span>Django</span><span>DRF</span><span>PostgreSQL</span><span>Bootstrap 5</span><span>Celery</span><span>Redis</span></div></div>
+<p class="note">▶ This is the live interactive preview of the project. The full application code is on GitHub.</p>
+<div class="screen"><div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="url">🔒 shophub.live-demo</span></div>
+<div class="inner"><h2 style="color:#f6d365;margin-bottom:6px">⚡ Flash Sale ends in <span id="cd">02:14:33</span></h2><p class="mut" style="margin-bottom:18px">Cart: <b id="cart" style="color:#f6d365">0</b> items — click a product to add it.</p><div class="grid"><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#123,#c9962e55)">📱</div><h3>Smartphone X Pro</h3><p class="mut">Seller: TechZone PK · ★4.8</p><p class="price">Rs 54,999</p></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#321,#f6d36544)">👟</div><h3>Running Shoes</h3><p class="mut">Seller: SportsHub · ★4.7</p><p class="price">Rs 6,499</p></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#132,#1677ff55)">🎧</div><h3>Wireless Earbuds</h3><p class="mut">Seller: AudioPoint · ★4.9</p><p class="price">Rs 3,999</p></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#213,#c9962e55)">⌚</div><h3>Smart Watch</h3><p class="mut">Seller: GadgetWala · ★4.6</p><p class="price">Rs 8,999</p></div></div><div class="row"><button class="btn" onclick="add()">🛒 Add to Cart</button><button class="btn ghost">Cash on Delivery</button><button class="btn ghost">JazzCash</button><button class="btn ghost">Easypaisa</button></div></div></div>
+<div class="feat"><div class="card"><h3>Multi-Vendor Roles</h3><p class="mut">Customer, seller, support and admin roles with server-side permissions.</p></div><div class="card"><h3>Payments for Pakistan</h3><p class="mut">COD, JazzCash/Easypaisa sandbox and bank transfer, all in PKR.</p></div><div class="card"><h3>Real-Time & Tested</h3><p class="mut">Channels chat, Celery/Redis background jobs and 141 passing pytest tests.</p></div></div>
+<footer>Built by <b>Abdul Rehman</b> · Full-Stack Web Developer · <a href="/">Back to Portfolio</a></footer>
+<script>let c=0;function add(){c++;document.getElementById('cart').textContent=c}let s=8073;setInterval(()=>{s--;let h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');document.getElementById('cd').textContent=h+':'+m+':'+x},1000)</script></body></html>
