@@ -90,7 +90,7 @@ export default function Contact() {
               <li>
                 <a href={PROFILE.mailto} className="contact-method">
                   <span className="contact-method-icon">
-                    <Icon name="mail" size={19} />
+                    <Icon name="mail" size={19} className="mail-icon" />
                   </span>
                   <span>
                     <span className="contact-method-label">Email me at</span>
@@ -107,7 +107,7 @@ export default function Contact() {
                   title="GitHub"
                 >
                   <span className="contact-method-icon">
-                    <Icon name="github" size={19} />
+                    <Icon name="github" size={19} className="github-icon" />
                   </span>
                   <span>
                     <span className="contact-method-label">GitHub</span>
@@ -124,7 +124,7 @@ export default function Contact() {
                   title="LinkedIn"
                 >
                   <span className="contact-method-icon">
-                    <Icon name="linkedin" size={19} />
+                    <Icon name="linkedin" size={19} className="linkedin-icon" />
                   </span>
                   <span>
                     <span className="contact-method-label">LinkedIn</span>

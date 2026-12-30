@@ -147,3 +147,17 @@
   .fiverr-icon{transition:none}
   .social-btn:hover .fiverr-icon,.contact-method:hover .fiverr-icon,.btn-x:hover .fiverr-icon{transform:none}
 }
+
+/* Social icons: hover par har icon apne asal brand color mein chamakta hai */
+.github-icon,.linkedin-icon,.instagram-icon,.youtube-icon,.mail-icon{transition:transform .3s ease,color .3s ease,filter .3s ease}
+.social-btn:hover .github-icon,.contact-method:hover .github-icon,.footer-links li:hover .github-icon{color:#ffffff;transform:scale(1.15);filter:drop-shadow(0 0 8px rgba(255,255,255,.65))}
+.social-btn:hover .linkedin-icon,.contact-method:hover .linkedin-icon,.footer-links li:hover .linkedin-icon{color:#0a66c2;transform:scale(1.15);filter:drop-shadow(0 0 8px rgba(10,102,194,.8))}
+.social-btn:hover .youtube-icon,.footer-links li:hover .youtube-icon{color:#ff0000;transform:scale(1.15);filter:drop-shadow(0 0 8px rgba(255,0,0,.75))}
+.social-btn:hover .instagram-icon,.footer-links li:hover .instagram-icon{transform:scale(1.15);filter:drop-shadow(0 0 8px rgba(214,41,118,.8))}
+.social-btn:hover .instagram-icon path,.footer-links li:hover .instagram-icon path{fill:url(#instagram-gradient)}
+.social-btn:hover .mail-icon,.contact-method:hover .mail-icon,.footer-links li:hover .mail-icon{color:#f6d365;transform:scale(1.15);filter:drop-shadow(0 0 8px rgba(246,211,101,.8))}
+.social-btn:hover .fiverr-icon{filter:drop-shadow(0 0 8px rgba(29,191,115,.85))}
+@media(prefers-reduced-motion:reduce){
+  .github-icon,.linkedin-icon,.instagram-icon,.youtube-icon,.mail-icon{transition:none}
+  .social-btn:hover .github-icon,.social-btn:hover .linkedin-icon,.social-btn:hover .instagram-icon,.social-btn:hover .youtube-icon,.social-btn:hover .mail-icon{transform:none}
+}

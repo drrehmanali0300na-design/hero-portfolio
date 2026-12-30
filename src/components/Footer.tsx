@@ -43,7 +43,7 @@ export default function Footer() {
                 aria-label="GitHub"
                 className="social-btn"
               >
-                <Icon name="github" size={18} />
+                <Icon name="github" size={18} className="github-icon" />
               </a>
               <a
                 href={PROFILE.linkedin}
@@ -52,7 +52,7 @@ export default function Footer() {
                 aria-label="LinkedIn"
                 className="social-btn"
               >
-                <Icon name="linkedin" size={18} />
+                <Icon name="linkedin" size={18} className="linkedin-icon" />
               </a>
               <a
                 href={PROFILE.instagram}
@@ -62,7 +62,7 @@ export default function Footer() {
                 className="social-btn"
                 title="Instagram"
               >
-                <Icon name="instagram" size={18} />
+                <Icon name="instagram" size={18} className="instagram-icon" />
               </a>
               <a
                 href={PROFILE.youtube}
@@ -72,7 +72,7 @@ export default function Footer() {
                 className="social-btn"
                 title="YouTube — Kahani Wala Official"
               >
-                <Icon name="youtube" size={18} />
+                <Icon name="youtube" size={18} className="youtube-icon" />
               </a>
               <a
                 href={PROFILE.fiverr}
@@ -85,7 +85,7 @@ export default function Footer() {
                 <Icon name="fiverr" size={18} className="fiverr-icon" />
               </a>
               <a href={PROFILE.mailto} aria-label="Email" className="social-btn">
-                <Icon name="mail" size={18} />
+                <Icon name="mail" size={18} className="mail-icon" />
               </a>
             </div>
           </div>
@@ -119,11 +119,11 @@ export default function Footer() {
             <h3 className="footer-heading">Get In Touch</h3>
             <ul className="footer-links footer-contact">
               <li>
-                <Icon name="mail" size={15} />
+                <Icon name="mail" size={15} className="mail-icon" />
                 <a href={PROFILE.mailto}>{PROFILE.email}</a>
               </li>
               <li>
-                <Icon name="github" size={15} />
+                <Icon name="github" size={15} className="github-icon" />
                 <a
                   href={PROFILE.github}
                   target="_blank"
@@ -133,7 +133,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <Icon name="linkedin" size={15} />
+                <Icon name="linkedin" size={15} className="linkedin-icon" />
                 <a
                   href={PROFILE.linkedin}
                   target="_blank"

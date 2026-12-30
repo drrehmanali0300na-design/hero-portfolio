@@ -73,7 +73,7 @@ export default function Projects() {
                       className="btn-x btn-x-outline btn-x-sm"
                       title={`${project.name} on GitHub`}
                     >
-                      <Icon name="github" size={15} />
+                      <Icon name="github" size={15} className="github-icon" />
                       GitHub
                     </a>
                   </div>

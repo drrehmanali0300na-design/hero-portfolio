@@ -60,7 +60,7 @@ export default function Hero() {
                 className="social-btn"
                 title="GitHub"
               >
-                <Icon name="github" size={19} />
+                <Icon name="github" size={19} className="github-icon" />
               </a>
               <a
                 href={PROFILE.linkedin}
@@ -70,7 +70,7 @@ export default function Hero() {
                 className="social-btn"
                 title="LinkedIn"
               >
-                <Icon name="linkedin" size={19} />
+                <Icon name="linkedin" size={19} className="linkedin-icon" />
               </a>
               <a
                 href={PROFILE.instagram}
@@ -80,7 +80,7 @@ export default function Hero() {
                 className="social-btn"
                 title="Instagram"
               >
-                <Icon name="instagram" size={19} />
+                <Icon name="instagram" size={19} className="instagram-icon" />
               </a>
               <a
                 href={PROFILE.youtube}
@@ -90,7 +90,7 @@ export default function Hero() {
                 className="social-btn"
                 title="YouTube — Kahani Wala Official"
               >
-                <Icon name="youtube" size={19} />
+                <Icon name="youtube" size={19} className="youtube-icon" />
               </a>
               <a
                 href={PROFILE.fiverr}
@@ -108,7 +108,7 @@ export default function Hero() {
                 className="social-btn"
                 title={PROFILE.email}
               >
-                <Icon name="mail" size={19} />
+                <Icon name="mail" size={19} className="mail-icon" />
               </a>
             </div>
           </div>
