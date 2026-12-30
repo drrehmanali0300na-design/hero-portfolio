@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { PROFILE } from "@/lib/profile";
 import Icon from "./Icons";
+import TypingText from "./TypingText";
 
 /**
  * Full-screen hero: intro + CTAs + socials on the left,
@@ -23,9 +24,8 @@ export default function Hero() {
               That Matter.
             </h1>
 
-            <p className="hero-role">
-              {PROFILE.role} — {PROFILE.firstName} {PROFILE.lastName}
-            </p>
+            {/* Rotating typing lines: 3 different lines, typed one by one */}
+            <TypingText />
 
             <p className="hero-lead">{PROFILE.heroIntro}</p>
 

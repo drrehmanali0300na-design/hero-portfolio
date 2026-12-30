@@ -106,3 +106,34 @@
   [data-reveal]{transform:none}
   .project-card,.service-card,.skill-card{transition:none}
 }
+
+/* --- Hero rotating typing text: 3 lines typed one by one --- */
+.hero-typing{
+  display:flex;align-items:center;flex-wrap:wrap;
+  min-height:2.6em; /* reserve space so layout never jumps */
+  margin:6px 0 18px;
+  font-size:clamp(1.45rem,3.4vw,2.15rem);
+  font-weight:800;line-height:1.25;letter-spacing:-.01em;
+}
+.hero-typing-text{
+  background:linear-gradient(92deg,#f6d365 0%,#e8b64c 45%,#fff3cf 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:#f6d365;
+  text-shadow:0 0 34px rgba(246,211,101,.22);
+  overflow-wrap:anywhere;
+}
+.hero-typing-cursor{
+  display:inline-block;flex:none;
+  width:3px;height:1.05em;margin-left:5px;border-radius:2px;
+  background:#f6d365;box-shadow:0 0 12px rgba(246,211,101,.85);
+  animation:typingCursorBlink 1s step-end infinite;
+}
+@keyframes typingCursorBlink{0%,100%{opacity:1}50%{opacity:0}}
+/* Keep the rest of the hero copy clearly readable over the 3D background */
+.hero-lead{color:#d7e1f0}
+@media(max-width:575px){
+  .hero-typing{min-height:3.4em;font-size:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-typing-cursor{animation:none}
+}
